@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|c:\\users\\anoof\\desktop\\c#\\booklistmvc\\booklistmvc\\views\\books\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|solutionrelative:booklistmvc\\views\\books\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|c:\\users\\anoof\\desktop\\c#\\booklistmvc\\booklistmvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|solutionrelative:booklistmvc\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|c:\\users\\anoof\\desktop\\c#\\booklistmvc\\booklistmvc\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|solutionrelative:booklistmvc\\views\\books\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|c:\\users\\anoof\\desktop\\c#\\booklistmvc\\booklistmvc\\wwwroot\\js\\booklist.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|solutionrelative:booklistmvc\\wwwroot\\js\\booklist.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|c:\\users\\anoof\\desktop\\c#\\booklistmvc\\booklistmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{225CCD3C-8BF2-6EFB-B8AF-3705D8768990}|BooklistMVC\\BooklistMVC.csproj|solutionrelative:booklistmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Upsert.cshtml",
+              "DocumentMoniker": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Books\\Upsert.cshtml",
+              "RelativeDocumentMoniker": "BooklistMVC\\Views\\Books\\Upsert.cshtml",
+              "ToolTip": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Books\\Upsert.cshtml",
+              "RelativeToolTip": "BooklistMVC\\Views\\Books\\Upsert.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T07:38:27.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "BooklistMVC\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "BooklistMVC\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T05:53:00.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Books\\Index.cshtml",
+              "RelativeDocumentMoniker": "BooklistMVC\\Views\\Books\\Index.cshtml",
+              "ToolTip": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Books\\Index.cshtml",
+              "RelativeToolTip": "BooklistMVC\\Views\\Books\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T05:43:35.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "booklist.js",
+              "DocumentMoniker": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\wwwroot\\js\\booklist.js",
+              "RelativeDocumentMoniker": "BooklistMVC\\wwwroot\\js\\booklist.js",
+              "ToolTip": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\wwwroot\\js\\booklist.js",
+              "RelativeToolTip": "BooklistMVC\\wwwroot\\js\\booklist.js",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwDsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-18T06:16:13.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BooklistMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\anoof\\Desktop\\C#\\BooklistMVC\\BooklistMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BooklistMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T05:37:40.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
